@@ -26,3 +26,4 @@ The canonical doc set for the weekly CI Watcher rotation - role, daily runbook, 
 - [`trigger-prow-ci-manually.md`](trigger-prow-ci-manually.md) - triggering CI jobs manually via the Gangway API
 - [`debugging-fvt-with-rhobs.md`](debugging-fvt-with-rhobs.md) - debugging FVT jobs with RHOBS CS telemetry
 - [`retrieving-must-gathers-from-ci-jobs.md`](retrieving-must-gathers-from-ci-jobs.md) - pulling must-gathers and installer log bundles from failed CI jobs (Prow artifacts and hive S3)
+- [`upstream-rosa-conformance-changes.md`](upstream-rosa-conformance-changes.md) - making, validating, and rolling out upstream changes for ROSA conformance; includes permanent test skips as a use case
